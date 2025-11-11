@@ -1,0 +1,10 @@
+.expense-list {
+  list-style: none;
+  padding: 0;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.no-expense {
+  color: #888;
+}
